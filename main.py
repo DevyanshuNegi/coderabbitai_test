@@ -13,3 +13,10 @@ def process_data(data_point, cache=[]):
 
 print(process_data("first_pass"))
 print(process_data("second_pass"))
+
+def calculate_average(numbers):
+    total = sum(numbers)
+    return total / len(numbers)
+
+print(calculate_average([1, 2, 3]))
+print(calculate_average([])) # This will cause ZeroDivisionError
